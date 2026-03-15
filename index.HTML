@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthTrack — Моніторинг здоров'я</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">Health<span>Track</span></div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#workouts">Тренування</a></li>
+                    <li><a href="#progress">Прогрес</a></li>
+                    <li><a href="#diet">Раціон</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <h1>Твій шлях до ідеального тіла</h1>
+            <p>Відстежуй тренування, харчування та досягай нових вершин щодня!</p>
+            <a href="#workouts" class="btn">Почати тренування</a>
+        </div>
+    </section>
+
+    <main class="container">
+        <section id="workouts" class="section">
+            <h2 class="section-title">Доступні тренування</h2>
+            <div class="workout-grid">
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=500&q=80" alt="Йога">
+                    <div class="card-content">
+                        <h3>Ранкова йога 🧘‍♀️</h3>
+                        <p>Комплекс вправ для гнучкості, розслаблення та енергії на весь день.</p>
+                        <ul class="features">
+                            <li>⏱ 20 хв</li>
+                            <li>📊 Початківець</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=500&q=80" alt="Силове тренування">
+                    <div class="card-content">
+                        <h3>Силовий інтенсив 🏋️‍♂️</h3>
+                        <p>Робота з власною вагою та гантелями для зміцнення м'язів кору.</p>
+                        <ul class="features">
+                            <li>⏱ 45 хв</li>
+                            <li>📊 Середній</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=500&q=80" alt="Кардіо">
+                    <div class="card-content">
+                        <h3>Кардіо HIIT 🏃‍♀️</h3>
+                        <p>Високоінтенсивне спалювання калорій за максимально короткий час.</p>
+                        <ul class="features">
+                            <li>⏱ 30 хв</li>
+                            <li>📊 Профі</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="progress" class="section bg-light rounded-section">
+            <h2 class="section-title">Мій прогрес 📈</h2>
+            <p>Ваша активність за останній тиждень зросла на <strong>15%</strong>. Ви виконали 4 тренування та спалили 1200 ккал!</p>
+            <div class="stats">
+                <p><strong>Ваші досягнення:</strong> 🌟 "Рання пташка", 🚫 "Тиждень без цукру".</p>
+            </div>
+        </section>
+
+        <section id="log" class="section">
+            <h2 class="section-title">Журнал тренувань 📓</h2>
+            <div class="bg-light rounded-section">
+                <p id="progress-text">Ви ще не виконали нових тренувань сьогодні.</p>
+                <ul id="workout-log-list" class="diet-list">
+                </ul>
+            </div>
+        </section>
+
+        <section id="diet" class="section">
+            <h2 class="section-title">Раціон 🥗</h2>
+            <p>Плануйте своє щоденне харчування та контролюйте баланс калорій.</p>
+            <ul class="diet-list">
+                <li><strong>Сніданок:</strong> Вівсянка з ягодами та горіхами</li>
+                <li><strong>Обід:</strong> Запечена куряча грудка та кіноа</li>
+                <li><strong>Вечеря:</strong> Легкий салат з тунцем та оливковою олією</li>
+            </ul>
+            <button id="toggle-diet-btn" class="btn" style="margin-top: 20px;">Показати поради щодо раціону</button>
+            <div id="diet-tips" style="display: none; margin-top: 15px; padding: 15px; background: #e8f8f5; border-radius: 8px;">
+                <p>💡 <strong>Порада:</strong> Пийте мінімум 2 літри води на день та уникайте швидких вуглеводів після 18:00 для кращого результату.</p>
+            </div>
+        </section>
+
+        <section class="section bg-light rounded-section" style="margin-top: 40px;">
+            <h2 class="section-title">Корисні звички 🧠</h2>
+            <div id="habit-buttons" style="display: flex; gap: 10px; justify-content: center; margin-bottom: 20px; flex-wrap: wrap;">
+                <button class="btn habit-btn" data-info="Сон - це основа відновлення. Намагайтеся спати 7-8 годин.">Сон</button>
+                <button class="btn habit-btn" data-info="Вода допомагає суглобам та травленню. Пийте часто, але невеликими порціями.">Гідратація</button>
+                <button class="btn habit-btn" data-info="Розтяжка після тренування зменшує біль у м'язах та покращує гнучкість.">Відновлення</button>
+            </div>
+            <div id="habit-info-box" style="padding: 20px; text-align: center; border: 2px dashed #27ae60; border-radius: 10px; font-size: 1.1rem;">
+                Оберіть звичку, щоб дізнатися більше.
+            </div>
+        </section>
+
+        <section id="blog" class="section">
+            <h2 class="section-title">Корисні статті 📚</h2>
+            <div id="articles-container"></div>
+        </section>
+
+        <section id="reviews" class="section bg-light rounded-section">
+            <h2 class="section-title">Залиште відгук про платформу 💬</h2>
+            <div class="form-container">
+                <input type="text" id="user-name" placeholder="Ваше ім'я" class="form-control">
+                <textarea id="user-comment" placeholder="Напишіть ваші враження або побажання..." class="form-control" rows="3"></textarea>
+
+                <p id="form-error" style="color: #e74c3c; display: none; font-weight: bold;">⚠️ Будь ласка, заповніть усі поля!</p>
+                <button id="submit-review-btn" class="btn">Надіслати відгук</button>
+            </div>
+
+            <div id="reviews-list" style="margin-top: 30px;">
+                <h3 style="border-bottom: 2px solid #27ae60; padding-bottom: 5px;">Останні відгуки:</h3>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>HealthTrack</h3>
+                    <p>Твій персональний помічник у світі фітнесу.</p>
+                </div>
+                <div>
+                    <h3>Контакти</h3>
+                    <p>📞 +38 (0**) ***-**-**</p>
+                    <p>📧 s****t@healthtrack.ua</p>
+                    <p>📍 м. Львів, вул. Спортивна, 1</p>
+                </div>
+            </div>
+            <div class="copy">
+                <p>&copy; 2026 HealthTrack. Всі права захищено.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+
+</body>
+</html>
